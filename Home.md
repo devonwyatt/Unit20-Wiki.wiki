@@ -22,7 +22,6 @@ Overall, these activities and tools are essential for managing and supporting a 
 ## Day to day system management -
 
 Day to day system management is the daily management of systems.
-
 This involves monitoring the IT system to ensure optimal performance and availability. 
 
 Those activities include:
