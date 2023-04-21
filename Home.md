@@ -1,5 +1,12 @@
 # Unit 20 A1
 
+## In this page -
+### Support activities and tools
+### Day to day system management
+### System Maintenance and disaster recovery procedures
+### An explanation of the tools and activities involved in managing user support requests
+### System Management
+
 ## Support activities and tools -
 
 Support activities and tools are used to manage and maintain a company's IT system in a way that ensures its optimal performance, security, and availability. 
